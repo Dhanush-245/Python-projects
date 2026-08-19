@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Ruff cache
+.ruff_cache/
