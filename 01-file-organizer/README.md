@@ -7,6 +7,7 @@
 - Recursive or non-recursive scanning
 - Document, image, audio, video, archive, code, and fallback categories
 - Dry-run preview before filesystem changes
+- Undo for the last run
 - Collision-safe renaming instead of overwriting files
 - Hidden-file exclusion and automated tests
 
@@ -18,6 +19,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python main.py sample_downloads --dry-run
 python main.py sample_downloads
+python main.py sample_downloads --undo
 ```
 
 Always inspect a dry run before organizing important data.

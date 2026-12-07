@@ -11,3 +11,5 @@ htmlcov/
 .env
 .env.*
 !.env.example
+
+.organizer_history.json
